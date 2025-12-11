@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.opening {
+    display: flex;
+    background-color: rgb(246, 255, 127);
+    align-items: center;
+    font-size: 40px;
+
+    font-family: "TASA Explorer", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700px;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    background-color: rgb(110, 110, 252);
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 10px;
+    white-space: nowrap;
+
+}
+
+nav a {
+    background-color: aliceblue;
+    border: solid black 2px;
+    border-radius: 5px;
+    font-size: 15px;
+    color: black;
+    text-decoration: none;
+
+    font-family: "TASA Explorer", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700px;
+    font-style: normal;
+    padding: 5px;
+}
+
+nav a:hover {
+    background-color: rgb(194, 226, 255);
+    font-size: 20px;
+    transition: font-size .5s ease;
+}
+
+.active {
+    background-image: linear-gradient(to bottom,rgb(255, 186, 186), rgb(226, 118, 118) );
+    font-size: 20px;
+}
+
+
+h1 {
+    font-family: "TASA Explorer", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700px;
+    font-style: normal;
+    font-size: 45px;
+}
+
+h3{
+    font-family: "Zalando Sans Expanded", sans-serif;
+}
+/* body/main changes */
+p {
+    padding: 10px;
+    padding-left: 0px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 25px;
+}
+
+body {
+    padding: 0px;
+    margin: 0px;
+    height: 100%;
+}
+
+main {
+    display: flex;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.1)), url("images/quebec-bg.jpg");
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    color: aliceblue;
+    padding: 10px;
+    gap: 10px;
+}
+.words{
+    padding: 30px 0;
+    margin:30px 0;
+    font-size: 25px;
+    padding-top:0px;
+    margin-top:0px;
+}
+.pics{
+    display: flex;
+    gap:20px;
+    font-size: 20px;
+    flex-direction: column;
+}
+img{
+    margin: 2px;
+    box-shadow: 3px 3px 3px rgb(131, 131, 131);
+    transition: transform 0.3s ease;
+}
+img:hover{
+    transform: scale(1.2);
+}
+img.logo{
+    box-shadow: none;
+    transition: none;
+    transform: none;
+}
+#owl{
+    padding-top: 5px;
+    margin-left:50px;
+    transform: scale(1.3);
+}
+
+/*pdf changes here */
+#pdf{
+    text-decoration: none;
+    color: rgb(183, 222, 255);
+    background-color: rgba(0,0,0,.2);
+    border-radius: 5px;
+}
+#pdf:hover{
+    text-decoration: solid rgb(183, 222, 255) underline;
+    background-color: rgba(0,0,0,.2);
+}
+/*table changes here*/
+
+table{
+    border-radius: 10px;
+    background-color: rgb(9, 86, 122);
+    border: 1px solid black;
+    height: 30px;
+    
+}
+table h2{
+    float: left;
+    width: 500px;
+}
+table td{
+    margin: 5px;
+    vertical-align: left;
+    padding:  10px;
+    
+}
+table ol{
+    margin-left:20px;
+}
+
+.title{
+    border-top: 1px solid black;
+}
+
+/*form changes here*/
+::placeholder{
+    font-style: italic;
+}
+.questions{
+    font-size: 25px;
+    text-wrap: none;
+    
+}
+.before{
+    font-size: 25px;
+    text-wrap: none;
+}
+input{
+    width:220px;
+    height: 50px;
+    font-size: 20px;
+    gap:25px;
+    margin: 10px 0;
+}
+
+input.dot{
+    width:30px;
+    height: 40px; 
+    
+}
+
+.mult{
+    display: flex;
+    font-size: 20px;
+    gap: 20px;
+}
+.mult1{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    text-wrap: wrap;
+}
+
+textarea{
+    width: 300px;
+    height: 100px;
+    font-size: 18px;
+    color: #808080;
+}
+/*footer Changes here*/
+footer {
+    display: flex;
+    background-color: rgb(110, 110, 252);
+    padding-bottom: 50px;
+    justify-content: center;
+    letter-spacing: 2px;
+    font-size: 15px;
+
+    font-family: "TASA Explorer", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700px;
+    font-style: normal;
+}
