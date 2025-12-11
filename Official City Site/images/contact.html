@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quebec City Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Beginner:wght@400..700&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+</head>
+<div class="opening">
+    <img class="logo" src="images/quebec-logo.png" alt="Quebec city logo" width="200px" height="150px">
+    <h1>Quebec City's Site</h1>
+</div><!--Search bar navigation-->
+<nav>
+    <a href="index.html">Home Page</a>
+    <a href="attractions.html">Attractions</a>
+    <a href="events.html">City Events</a>
+    <a href="outdoors.html">Outdoor Activities</a>
+    <a href="family.html">Family Friendly Activies</a>
+    <a href="restaurants.html">Restaurants</a>
+    <a href="cultural.html">Culture</a>
+    <a class="active" href="contact.html">Q&A</a>
+</nav>
+
+<body>
+    <main>
+        <div class="words">
+    
+            <h2>Common Questions</h2>
+            <h3>What is the weather like?</h3>
+            <p>It has extreamly cold and harsh winters (-13F<sup>o</sup> to -22F<sup>o</sup> at night) but warm
+                summers.(77F<sup>o</sup> to 51F<sup>o</sup>). 120 inches of snow is normal during the year.</p>
+            <br>
+            <h3>What is the dominant language?</h3>
+            <p>French is the dominant language but there are lots of people especialy in tourist areas who speak
+                english.</p>
+            <br>
+
+            <h3>When is the best time to visit?</h3>
+            <p>Depends on what you are looking for. Winter has a more magical atmosphere, Spring has lots of sweet
+                treats, Summer is a carefree adventure, and Fall has beautiful fall colors.</p>
+            <br>
+
+            <h3>What type of money should I bring?</h3>
+            <p>Quebec City uses Canadian Dollars. 1 US Dollar is 1.4 Canadian Dollar.</p>
+            <br>
+
+            <h3>Should I rent a car?</h3>
+            <p>No. Parking is difficult to find. Most of the attractions are best seen on foot. If you need farther
+                travel use a taxi or bus.</p>
+
+            <h3>Are there drinking fountains I can use?</h3>
+            <p>Yes. There are lots of drinking fountains along with lots of places to refill your water bottle. Make sure to drink lots of H<sub>2</sub>O!</p>
+            <br>
+        </div>
+        <form class="questions">
+            <h1>Contact Us</h1>
+            <p><b>Have any questions? Ask us!</b></p>
+            <label><input type="email" placeholder="Email@email.com"> What is your Email address?</label>
+            <label><input type="tel" placeholder="XXX-XXX-XXXX"> What is your phone number?</label>
+            <label><input type="text" placeholder="Ask here"> What is your question?</label>
+        </form>
+        <form class="before">
+            <h1>Been here before?</h1>
+            <p><b>Tell us all about it! We would love your feedback</b></p>
+            <label><input type="email" placeholder="Email@email.com"> What is your Email address?</label>
+            <p>What would you rate your stay?</p>
+            <div class="mult">
+                <label><input type="radio" name="rate" class="dot"> 1: I didn't enjoy it.</label>
+                <label><input type="radio" name="rate" class="dot"> 2: It wasn't great.</label>
+                <label><input type="radio" name="rate" class="dot"> 3: Nothing great, nothing bad.</label>
+                <label><input type="radio" name="rate" class="dot"> 4: I liked it.</label>
+                <label><input type="radio" name="rate" class="dot"> 2: It was so much fun!</label>
+            </div>
+            <p>What would you recommend to new visitors?</p>
+            <div class="mult1">
+                <label><input type="checkbox"> The aquarium</label>
+                <label><input type="checkbox"> The winter festival</label>
+                <label><input type="checkbox"> The summer festival</label>
+                <label><input type="checkbox"> Canyon Sainte-Anne</label>
+                <label><input type="checkbox"> Montmorency Falls</label>
+                <label><input type="checkbox"> Other</label>
+            </div>
+            <p>Tell us all about your trip!</p>
+            <textarea>I loved my stay!</textarea>
+        </form>
+
+    </main>
+</body>
+<footer>
+    <p>&copy; Made by Seth Carlson</p>
+</footer>
+
+</html>
